@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Web App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <div class="todo-app">
+            <h1 class="title">To-Do List</h1>
+
+            <!-- Countdown Deadline -->
+            <div id="deadline-warning" class="deadline-warning"></div>
+
+
+            <!-- Stats -->
+            <div class="stats">
+                <div>Total Tasks: <span id="totalTasks">0</span></div>
+                <div>Completed: <span id="completedTasks">0</span></div>
+                <div>Pending: <span id="pendingTasks">0</span></div>
+                <div>
+                    Progress: <span id="progressText">0%</span>
+                    <div class="progress-bar">
+                        <div id="progressBar" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Task -->
+            <div class="add-task">
+                <input type="text" id="taskInput" placeholder="Add a todo...">
+                <input type="datetime-local" id="deadlineInput">
+                <button id="addBtn">+</button>
+            </div>
+
+            <!-- Search, Filter & Delete All -->
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search tasks...">
+                <select id="filterSelect">
+                    <option value="all">All</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                    <option value="overdue">Overdue</option>
+                </select>
+                <button id="deleteAllBtn" class="btn-danger">Delete All</button>
+            </div>
+
+            <!-- Task Table -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Task</th>
+                        <th>Deadline ⬇️</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="taskList"></tbody>
+            </table>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2025 To-Do List App | Created by <strong>Okky Dwi Priyanto</strong></p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
